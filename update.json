@@ -20,11 +20,11 @@
    "ids": [
     "8JJ56NM6"
    ],
-   "versionCode": 10913,
+   "versionCode": 10915,
    "versionName": "1.9.1",
-   "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.1/CarHome-1.9.1-82c012c8.apk",
-   "sha256": "82c012c87b360d25503127976b14527879dfcd6b96cb04183ece1f2898e4e204",
-   "notes": "إصلاح: البحث في التطبيقات داخل الشاشة الثانية (يوتيوب)\nFix: search in apps on the second panel (YouTube)"
+   "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.1/CarHome-1.9.1-45d4a043.apk",
+   "sha256": "45d4a043d694abca53ea72261d620c90bc13f18621c8243c837ad2e450dcd653",
+   "notes": "تحسين: البانل اليسار يفتح أسرع، ويوتيوب يفتح في البانل على طول\nImproved: left panel opens faster, YouTube opens in the panel right away"
   }
  ]
 }
