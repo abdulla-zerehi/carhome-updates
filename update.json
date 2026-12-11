@@ -11,7 +11,7 @@
     "ES2MN7PM"
    ],
    "versionCode": 10911,
-   "versionName": "1.9.1",
+   "versionName": "1.9.1 (10911)",
    "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.1/CarHome-1.9.1-fb2455d8.apk",
    "sha256": "fb2455d8792174658d71b73095e7d66372c789c513912b53b0d9f58cc0614579",
    "notes": "Fix: call card in Iris is compact again\nإصلاح: بطاقة المكالمة في Iris رجعت صغيرة"
@@ -21,7 +21,7 @@
     "8JJ56NM6"
    ],
    "versionCode": 10915,
-   "versionName": "1.9.1",
+   "versionName": "1.9.1 (10915)",
    "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.1/CarHome-1.9.1-45d4a043.apk",
    "sha256": "45d4a043d694abca53ea72261d620c90bc13f18621c8243c837ad2e450dcd653",
    "notes": "تحسين: البانل اليسار يفتح أسرع، ويوتيوب يفتح في البانل على طول\nImproved: left panel opens faster, YouTube opens in the panel right away"
