@@ -20,11 +20,11 @@
    "ids": [
     "8JJ56NM6"
    ],
-   "versionCode": 10915,
-   "versionName": "1.9.1 (10915)",
-   "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.1/CarHome-1.9.1-45d4a043.apk",
-   "sha256": "45d4a043d694abca53ea72261d620c90bc13f18621c8243c837ad2e450dcd653",
-   "notes": "تحسين: البانل اليسار يفتح أسرع، ويوتيوب يفتح في البانل على طول\nImproved: left panel opens faster, YouTube opens in the panel right away"
+   "versionCode": 10916,
+   "versionName": "1.9.1 (10916)",
+   "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.1/CarHome-1.9.1-8195ccac.apk",
+   "sha256": "8195ccac80130e41c2aee8108c27ed24a3b2ddb45d2d2f993234bf68cac2c335",
+   "notes": "إصلاح: البانل اليسار يفتح أسرع، ويوتيوب (حتى النسخ المعدلة) يفتح في البانل على طول\nFix: left panel opens faster, YouTube (also patched versions) opens in the panel right away"
   }
  ]
 }
