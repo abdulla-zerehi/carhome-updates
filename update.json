@@ -25,6 +25,16 @@
    "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.1/CarHome-1.9.1-8195ccac.apk",
    "sha256": "8195ccac80130e41c2aee8108c27ed24a3b2ddb45d2d2f993234bf68cac2c335",
    "notes": "إصلاح: البانل اليسار يفتح أسرع، ويوتيوب (حتى النسخ المعدلة) يفتح في البانل على طول\nFix: left panel opens faster, YouTube (also patched versions) opens in the panel right away"
+  },
+  {
+   "ids": [
+    "4WM78Q6Y"
+   ],
+   "versionCode": 10933,
+   "versionName": "1.9.1 (10933)",
+   "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.1/CarHome-1.9.1-5baa3dca.apk",
+   "sha256": "5baa3dcaa1c2670e222762450f197d92dddefa0442dd0d51276cfa880d5e0db5",
+   "notes": "المساعد الذكي (اشتراك) + صوت جديد + تحسينات البانل\nSmart assistant (subscription), new voice, panel fixes"
   }
  ]
 }
