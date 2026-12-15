@@ -18,16 +18,6 @@
   },
   {
    "ids": [
-    "4WM78Q6Y"
-   ],
-   "versionCode": 10933,
-   "versionName": "1.9.1 (10933)",
-   "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.1/CarHome-1.9.1-5baa3dca.apk",
-   "sha256": "5baa3dcaa1c2670e222762450f197d92dddefa0442dd0d51276cfa880d5e0db5",
-   "notes": "المساعد الذكي (اشتراك) + صوت جديد + تحسينات البانل\nSmart assistant (subscription), new voice, panel fixes"
-  },
-  {
-   "ids": [
     "8JJ56NM6"
    ],
    "versionCode": 10925,
@@ -35,6 +25,16 @@
    "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.1/CarHome-1.9.1-9d35db24.apk",
    "sha256": "9d35db2483deea2572f21801b9e7de86bd81fa33c47b528f5ffbfb51d221b750",
    "notes": "إصلاح: اللوحة اليسار ما كانت تفتح مع يوتيوب المعدّل\nFix: the left panel stayed empty with the patched YouTube"
+  },
+  {
+   "ids": [
+    "4WM78Q6Y"
+   ],
+   "versionCode": 10940,
+   "versionName": "1.9.2 (10940)",
+   "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.2/CarHome-1.9.2-9127d41c.apk",
+   "sha256": "9127d41c2c0d96945376ceb3afde35b5cc78434fb0a1c78ea71b3d6bafb2d78b",
+   "notes": "Car Home 1.9.2 (before everyone):\n• Lights widget: headlights, fog, interior and door light from the screen\n• The assistant knows when you finished talking, and asks for what is missing\n• Waze widget: starts the route and brings you back to Car Home\nالجديد (قبل الكل):\n• ودجت الإضاءة: الأنوار والضباب وإضاءة الكابينة والباب من الشاشة\n• المساعد يعرف متى خلصت كلامك، ويسألك عن الناقص\n• ودجت ويز: يبدأ المسار ويرجعك لـ Car Home"
   }
  ]
 }
