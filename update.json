@@ -32,9 +32,9 @@
    ],
    "versionCode": 10940,
    "versionName": "1.9.2 (10940)",
-   "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.2/CarHome-1.9.2-07585fae.apk",
-   "sha256": "07585fae00563c4a2671c346b40d7d9b73f79de8022f30adb6d12407329718e8",
-   "notes": "Car Home 1.9.2 (before everyone):\n• Lights widget: headlights, fog, interior and door light from the screen\n• The assistant knows when you finished talking, and asks for what is missing\n• Waze widget: starts the route and brings you back to Car Home\nالجديد (قبل الكل):\n• ودجت الإضاءة: الأنوار والضباب وإضاءة الكابينة والباب من الشاشة\n• المساعد يعرف متى خلصت كلامك، ويسألك عن الناقص\n• ودجت ويز: يبدأ المسار ويرجعك لـ Car Home"
+   "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.2/CarHome-1.9.2-647addd9.apk",
+   "sha256": "647addd9c4ec3513147ffcc0417546889fcbed58d60cbb31ccb77ffc84d94bc9",
+   "notes": "Car Home 1.9.2 (before everyone):\n• Lights widget: headlights, fog, interior, door and daytime lights from the screen\n• The assistant knows when you finished talking, and asks for what is missing\n• Waze widget: starts the route and brings you back to Car Home\nالجديد (قبل الكل):\n• ودجت الإضاءة: الأنوار والضباب والداخلية والأبواب والنهارية من الشاشة\n• المساعد يعرف متى خلصت كلامك، ويسألك عن الناقص\n• ودجت ويز: يبدأ المسار ويرجعك لـ Car Home"
   }
  ]
 }
