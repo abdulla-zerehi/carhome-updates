@@ -32,9 +32,9 @@
    ],
    "versionCode": 10940,
    "versionName": "1.9.2 (10940)",
-   "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.2/CarHome-1.9.2-24ec44e6.apk",
-   "sha256": "24ec44e6474eaba7ab0b26facd805a0afe50a963a7806d6bbf6c228ee0223df7",
-   "notes": "Car Home 1.9.2 (before everyone):\n• Lights widget: headlights, fog, interior, door and daytime lights from the screen\n• The assistant knows when you finished talking, and asks for what is missing\n• Waze widget: starts the route and brings you back to Car Home\nالجديد (قبل الكل):\n• ودجت الإضاءة: الأنوار والضباب والداخلية والأبواب والنهارية من الشاشة\n• المساعد يعرف متى خلصت كلامك، ويسألك عن الناقص\n• ودجت ويز: يبدأ المسار ويرجعك لـ Car Home"
+   "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.2/CarHome-1.9.2-d7b75909.apk",
+   "sha256": "d7b75909042d37e198e6b41031c96529589f1d05ffd8fb7240db7ac458f464ef",
+   "notes": "What's new:\n• Smart assistant (29 AED a month, from Connect): talk to it like a person, a man's or a woman's voice, and it knows your car\n• The assistant knows when you have finished speaking and asks for what is missing (\"Where to?\")\n• Lights widget: headlights, fog lights, interior, door and daytime lights from the screen\n• Waze widget: Home, Work or any place, starts the route and brings you back to Car Home\n• Climate: rear A/C (Front | Rear) and heated steering wheel levels\n• Second screens: keyboard search, faster opening, and the modded YouTube opens\n• Iris: Energy page with the car picture and live energy flow\n• Home: two-page weather and drag to arrange the widgets\n• Fixes and improvements across the app\nالجديد:\n• المساعد الذكي (اشتراك 29 درهم بالشهر من صفحة الاتصال): كلّمه مثل ما تكلّم شخص، بصوت رجل أو امرأة، ويعرف سيارتك\n• المساعد صار يعرف متى خلصت كلامك، ويسألك عن الناقص (\"وين تبي تروح؟\")\n• ودجت الإضاءة: الأنوار والضباب والداخلية والأبواب والنهارية من الشاشة\n• ودجت Waze: البيت أو الدوام أو أي مكان، يبدأ المسار ويرجعك لـ Car Home\n• المكيف: المكيف الخلفي (أمام | خلف)، وتدفئة المقود بمستوياتها\n• الشاشتين: البحث بالكيبورد، وتفتح أسرع، ويوتيوب المعدّل يفتح\n• Iris: صفحة الطاقة مع صورة السيارة وحركة الطاقة مباشرة\n• الرئيسية: الطقس بصفحتين، وترتيب الودجتات بالسحب\n• إصلاحات وتحسينات في التطبيق"
   }
  ]
 }
