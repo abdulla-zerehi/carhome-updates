@@ -12,9 +12,9 @@
    ],
    "versionCode": 10941,
    "versionName": "1.9.2 (10941)",
-   "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.2/CarHome-1.9.2-65040168.apk",
-   "sha256": "65040168f53ae8a2b362314b33a92e469d1c1d189cd75020473fd1ea5181ae1e",
-   "notes": "Smart assistant button on Home: tap and speak (your wheel mic opens BYD's assistant on this BYD software)\nزر المساعد الذكي في الرئيسية: اضغط وتكلم (زر المقود يفتح مساعد BYD في نسخة BYD هذي)"
+   "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.2/CarHome-1.9.2-4ebedeee.apk",
+   "sha256": "4ebedeeeeda4d4b49ed34aa71e07ee14c70c69c60a011b06c701b66d116eacf2",
+   "notes": "Your steering wheel mic now opens the smart assistant, and the Home button stays as a second way\nزر المايك في المقود صار يفتح المساعد الذكي، وزر الرئيسية باقي كطريقة ثانية"
   }
  ]
 }
