@@ -45,6 +45,16 @@
    "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.2/CarHome-1.9.2-17cc998d.apk",
    "sha256": "17cc998d608db4aeebd8f1a74964a4f6426c5e939c7a6a37b9a2cedb5ecfa29b",
    "notes": "Fix for your car"
+  },
+  {
+   "ids": [
+    "9D9AKA3E"
+   ],
+   "versionCode": 10941,
+   "versionName": "1.9.2 (10941)",
+   "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.2/CarHome-1.9.2-17cc998d.apk",
+   "sha256": "17cc998d608db4aeebd8f1a74964a4f6426c5e939c7a6a37b9a2cedb5ecfa29b",
+   "notes": "Fix: the steering wheel mic button opens the smart assistant\nإصلاح: زر الميكروفون في المقود يفتح المساعد الذكي"
   }
  ]
 }
