@@ -1,60 +1,8 @@
 {
- "versionCode": 10940,
- "versionName": "1.9.2",
- "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.2/CarHome-1.9.2.apk",
- "sha256": "d7b75909042d37e198e6b41031c96529589f1d05ffd8fb7240db7ac458f464ef",
- "notes": "What's new:\n• Smart assistant (29 AED a month, from Connect): talk to it like a person, a man's or a woman's voice, and it knows your car\n• The assistant knows when you have finished speaking and asks for what is missing (\"Where to?\")\n• Lights widget: headlights, fog lights, interior, door and daytime lights from the screen\n• Waze widget: Home, Work or any place, starts the route and brings you back to Car Home\n• Climate: rear A/C (Front | Rear) and heated steering wheel levels\n• Second screens: keyboard search, faster opening, and the modded YouTube opens\n• Iris: Energy page with the car picture and live energy flow\n• Home: two-page weather and drag to arrange the widgets\n• Fixes and improvements across the app\nالجديد:\n• المساعد الذكي (اشتراك 29 درهم بالشهر من صفحة الاتصال): كلّمه مثل ما تكلّم شخص، بصوت رجل أو امرأة، ويعرف سيارتك\n• المساعد صار يعرف متى خلصت كلامك، ويسألك عن الناقص (\"وين تبي تروح؟\")\n• ودجت الإضاءة: الأنوار والضباب والداخلية والأبواب والنهارية من الشاشة\n• ودجت Waze: البيت أو الدوام أو أي مكان، يبدأ المسار ويرجعك لـ Car Home\n• المكيف: المكيف الخلفي (أمام | خلف)، وتدفئة المقود بمستوياتها\n• الشاشتين: البحث بالكيبورد، وتفتح أسرع، ويوتيوب المعدّل يفتح\n• Iris: صفحة الطاقة مع صورة السيارة وحركة الطاقة مباشرة\n• الرئيسية: الطقس بصفحتين، وترتيب الودجتات بالسحب\n• إصلاحات وتحسينات في التطبيق",
- "minCode": 0,
- "cars": [
-  {
-   "ids": [
-    "EHJ33XVH"
-   ],
-   "versionCode": 10941,
-   "versionName": "1.9.2 (10941)",
-   "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.2/CarHome-1.9.2-4ebedeee.apk",
-   "sha256": "4ebedeeeeda4d4b49ed34aa71e07ee14c70c69c60a011b06c701b66d116eacf2",
-   "notes": "Your steering wheel mic now opens the smart assistant, and the Home button stays as a second way\nزر المايك في المقود صار يفتح المساعد الذكي، وزر الرئيسية باقي كطريقة ثانية"
-  },
-  {
-   "ids": [
-    "4P63X3ZN"
-   ],
-   "versionCode": 10941,
-   "versionName": "1.9.2 (10941)",
-   "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.2/CarHome-1.9.2-17cc998d.apk",
-   "sha256": "17cc998d608db4aeebd8f1a74964a4f6426c5e939c7a6a37b9a2cedb5ecfa29b",
-   "notes": "Fix for your car"
-  },
-  {
-   "ids": [
-    "ZGJRYGCP"
-   ],
-   "versionCode": 10941,
-   "versionName": "1.9.2 (10941)",
-   "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.2/CarHome-1.9.2-17cc998d.apk",
-   "sha256": "17cc998d608db4aeebd8f1a74964a4f6426c5e939c7a6a37b9a2cedb5ecfa29b",
-   "notes": "Fix for your car"
-  },
-  {
-   "ids": [
-    "USMNN444"
-   ],
-   "versionCode": 10941,
-   "versionName": "1.9.2 (10941)",
-   "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.2/CarHome-1.9.2-17cc998d.apk",
-   "sha256": "17cc998d608db4aeebd8f1a74964a4f6426c5e939c7a6a37b9a2cedb5ecfa29b",
-   "notes": "Fix for your car"
-  },
-  {
-   "ids": [
-    "9D9AKA3E"
-   ],
-   "versionCode": 10941,
-   "versionName": "1.9.2 (10941)",
-   "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.2/CarHome-1.9.2-17cc998d.apk",
-   "sha256": "17cc998d608db4aeebd8f1a74964a4f6426c5e939c7a6a37b9a2cedb5ecfa29b",
-   "notes": "Fix: the steering wheel mic button opens the smart assistant\nإصلاح: زر الميكروفون في المقود يفتح المساعد الذكي"
-  }
- ]
+ "versionCode": 10942,
+ "versionName": "1.9.2.1",
+ "apk": "https://github.com/abdulla-zerehi/carhome-updates/releases/download/v1.9.2.1/CarHome-1.9.2.1.apk",
+ "sha256": "5c9e55cb6207d2d509047fe443ae8e4f26e730698025f803f7d8daecfa015b98",
+ "notes": "\u2022 Smart assistant (subscribers): book a restaurant by voice\n\u2022 It fills the booking page, dials them or watches a table\n\u2022 \"Take me home\" or \"Take me to work\": the route starts\n\u2022 The wheel's mic button opens the assistant on DiLink 5.0 too\n\u2022 Two panels: both apps come back after a start or a new Design\n\u2022 Friends with Qore can ask for your apps: you choose\n\u2022 New: clearer Iris Home, Clear panel, Quran Radio from Cairo\n\u2022 \u0627\u0644\u0645\u0633\u0627\u0639\u062f \u0627\u0644\u0630\u0643\u064a (\u0644\u0644\u0645\u0634\u062a\u0631\u0643\u064a\u0646): \u062a\u0642\u062f\u0631 \u0627\u0644\u062d\u064a\u0646 \u062a\u062d\u062c\u0632 \u0645\u0637\u0639\u0645 \u0628\u0635\u0648\u062a\u0643\n\u2022 \u064a\u0639\u0628\u0651\u064a \u0644\u0643 \u0635\u0641\u062d\u0629 \u0627\u0644\u062d\u062c\u0632\u060c \u0623\u0648 \u064a\u062a\u0635\u0644 \u0644\u0643 \u0628\u0627\u0644\u0645\u0637\u0639\u0645\u060c \u0623\u0648 \u064a\u0631\u0627\u0642\u0628 \u0644\u0643 \u0637\u0627\u0648\u0644\u0629\n\u2022 \u00ab\u0648\u062f\u0646\u064a \u0627\u0644\u0628\u064a\u062a\u00bb \u0623\u0648 \u00ab\u0648\u062f\u0646\u064a \u0627\u0644\u062f\u0648\u0627\u0645\u00bb: \u064a\u0628\u062f\u0623 \u0627\u0644\u0645\u0633\u0627\u0631 \u0639\u0644\u0649 \u0637\u0648\u0644\n\u2022 \u0632\u0631 \u0627\u0644\u0645\u0627\u064a\u0643 \u0641\u064a \u0627\u0644\u0645\u0642\u0648\u062f \u064a\u0641\u062a\u062d \u0627\u0644\u0645\u0633\u0627\u0639\u062f \u0639\u0644\u0649 DiLink 5.0 \u0628\u0639\u062f\n\u2022 \u0627\u0644\u0634\u0627\u0634\u062a\u064a\u0646: \u0627\u0644\u062a\u0637\u0628\u064a\u0642\u064a\u0646 \u064a\u0631\u062c\u0639\u0648\u0646 \u0628\u0639\u062f \u0627\u0644\u062a\u0634\u063a\u064a\u0644 \u0648\u0628\u0639\u062f \u062a\u063a\u064a\u064a\u0631 \u0627\u0644\u062a\u0635\u0645\u064a\u0645\n\u2022 \u0631\u0628\u0639\u0643 \u0627\u0644\u0644\u064a \u0639\u0646\u062f\u0647\u0645 Qore \u064a\u0642\u062f\u0631\u0648\u0646 \u064a\u0637\u0644\u0628\u0648\u0646 \u062a\u0637\u0628\u064a\u0642\u0627\u062a\u0643: \u0625\u0646\u062a \u062a\u062e\u062a\u0627\u0631\n\u2022 \u062c\u062f\u064a\u062f: \u0631\u0626\u064a\u0633\u064a\u0629 Iris \u0623\u0648\u0636\u062d\u060c \u0645\u0633\u062d \u0627\u0644\u0644\u0648\u062d\u0629\u060c \u0625\u0630\u0627\u0639\u0629 \u0627\u0644\u0642\u0631\u0622\u0646 \u0645\u0646 \u0627\u0644\u0642\u0627\u0647\u0631\u0629",
+ "minCode": 0
 }
